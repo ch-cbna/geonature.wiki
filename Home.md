@@ -1,4 +1,5 @@
 Ce tutoriel détaille les étapes d'installation globale de Geonature en mode Développement.
+
 [Documentation officielle](https://docs.geonature.fr/installation.html#prerequis) (pour installer en Production)
 
 Les applications suivantes seront installées :
@@ -45,6 +46,7 @@ Pour connecter directement votre machine à votre compte Github et ainsi éviter
 
 **Fonctionnement de Github**
 ![c655d17aae28d13c9cdfb384db4861ec.png](file:///home/choarau/.config/joplin-desktop/resources/0bf2e2f23b6541829a2c72c73b9381b6.png)
+![](http://justinbois.github.io/bootcamp/2021/_images/jessica_lord_git_diagram.png)
 
 source : http://justinbois.github.io/bootcamp/2021/lessons/l12_version_control_with_git.html
 
@@ -59,7 +61,7 @@ source : http://justinbois.github.io/bootcamp/2021/lessons/l12_version_control_w
 1.  Se placer dans le répertoire du dépôt local
     `cd ~/workspace/geonature/web/`
 2.  Récupérer la clé SSH du dépôt distant (copier)
-    ![2786b8ac96fd2ca70430914cad5b224e.jpg](file:///home/choarau/.config/joplin-desktop/resources/5c0b27b98410433d89b96513f9583651.jpg)
+
 3.  Cloner le dépôt distant dans le dépôt local
     `git clone git@github.com:PnX-SI/GeoNature.git`
 
@@ -160,7 +162,6 @@ Toutes les opérations d'administration se font, au départ, avec l'utilisateur 
     `CREATE ROLE geonatadmin WITH LOGIN PASSWORD 'geonatadmin';`
 - Vérifier les utilisateurs (rôles) de PostgreSQL :
     `\du`
-    ![1f787b4613fdb15e43b9df279d1aa36d.png](file:///home/choarau/.config/joplin-desktop/resources/abba203781524b238f8e7b40250bd75e.png)
 
 `\q` permettra, à la fin de cette session d'administration dans PostgreSQL, de reprendre la main en tant qu'utilisateur du système.
 
@@ -370,7 +371,6 @@ Lancer le fichier d’installation et de configuration de l’application
 
 - Dans le dossier Config : Copier/Coller les fichiers *geonature_config.toml.sample* & *settings.ini.sample*
 
-![8c8af4823b5a756fef0d8835a8845f22.jpg](file:///home/choarau/.config/joplin-desktop/resources/5e04e8d7f6184334b18540df308638a2.jpg)
 
 - Editer ces fichiers pour changer le nom d'utilisateur PostgreSQL et le nom de la BDD  et créer un Secret Key:
 
@@ -435,7 +435,6 @@ taxhub_release=develop
 
 `./04_install_frontend.sh --dev`
 
-![8761b8cdba4d9ea3ef4e0955e8ac1283.jpg](file:///home/choarau/.config/joplin-desktop/resources/78354d6496434f06802758504ccb45d7.jpg)
 
 ## 3. Lancer Geonature
 
@@ -478,7 +477,7 @@ Ouvrir 4 consoles :
 **Gunicorn**
 Gunicorn est un WSGI (Web Server Gateway Interface). WSGI est une norme qui sert à définir comment un serveur Python et son application peuvent discuter.
 
-![WSGI.jpg](file:///home/choarau/.config/joplin-desktop/resources/e04d81b9a0604fa78cea4b9672bf02b6.jpg)![35abb37ca12c24f7d7b9ea25a2519813.png](file:///home/choarau/.config/joplin-desktop/resources/bca763f18436468da719a4b93dc3de13.png)
+![](https://miro.medium.com/max/1400/1*zGC7qRcsw4G9I9u9KjMqaQ.png)
 
 source : https://faun.pub/deploy-flask-app-with-nginx-using-gunicorn-7fda4f50066a
 
