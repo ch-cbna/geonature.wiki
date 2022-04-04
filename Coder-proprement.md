@@ -1,3 +1,6 @@
+Cette documentation est un condensé de [Coder proprement - Chapitre 17](https://dl.leneveu.fr/public/Coder_Proprement.pdf)
+
+
 ## Commentaires
 
 - Un commentaire doit être concis et doit expliquer ce que le code est incapable d'exprimer par lui-même
