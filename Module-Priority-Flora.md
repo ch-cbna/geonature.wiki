@@ -3,17 +3,13 @@
 `git clone git@github.com:PnX-SI/gn_module_flore_prioritaire.git flore_prioritaire`
 
 1.  Installer le module packagé :
-    `geonature install-packaged-gn-module --build false /home/choarau/workspace/geonature/flore_sentinelle/flore_prioritaire gn_module_flore_prioritaire`
+    `geonature install-packaged-gn-module --build false /home/choarau/workspace/geonature/flore_sentinelle/flore_prioritaire PRIORITY_FLORA`
     
-2.  Si le module existe déjà : `geonature db stamp <ID revision>` , ex : acf3b4dbdbdc
-    (/home/choarau/workspace/geonature/flore\_sentinelle/flore\_prioritaire/backend/gn\_module\_flore\_prioritaire/migrations/acf3b4dbdbdc\_create\_branch\_flore_prioritaire.py)
-    
-3.  Relancer l'installation :
-    `geonature install-packaged-gn-module --build false /home/choarau/workspace/geonature/flore_sentinelle/flore_prioritaire gn_module_flore_prioritaire`
+2.  Si le module existe déjà : `geonature db stamp priority_flora@base`
 
-5.  Ajouter dans package.json dans le paramètre "devdependencies" les dépendances (dependencies + devdependencies) du package.json de geonature pour avoir l'autocomplétion dans VSCode.
+3.  Ajouter dans **package.json** dans le paramètre "devdependencies" les dépendances (dependencies + devdependencies) du package.json de geonature pour avoir l'autocomplétion dans VSCode.
     
-6.  Si dossier Node_modules existe déjà dans module, ça bloque pour réinstaller le module en question, il faut le supprimer du frontend (module) !
+Si le dossier Node_modules existe dans le frontend du module, ça bloque pour réinstaller le module en question, il faut le supprimer !
     
 7.  Créer un lien symbolique
     `ln -s path/to/module external_module/{MODULE_CODE}` (pour activer le frontend)
