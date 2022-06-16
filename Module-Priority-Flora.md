@@ -63,4 +63,12 @@ geonature db revision -m "create shared_conservation_nomenclatures branch" --hea
  Fix backend/migrations: Alembic revision -> create schema priority_flora
  Fix backend/migrations: Alembic revision -> import data_ref to priority_flora
 
+
+***
+
 # Récupérer données sur l'ancien serveur Flore Sentinelle
+
+BDD Bilan Stationnel v1 : appli_flore
+Table "florepatri"
+
+TODO : créer branche alembic avec migrations données (voir flore-sentinelle-migration)
