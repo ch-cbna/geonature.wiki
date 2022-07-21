@@ -239,8 +239,8 @@ https://wiki-intranet.cbn-alpin.fr/informatique/aides/postgresql#deplacer_le_dos
 
 ## 3. Modifier les fichiers de configuration en local
 
-- A la racine : Copier/Coller les fichiers *settings.ini.sample*
-- Dans apptax : Copier/Coller les fichiers *config.py.sample*
+- A la racine : Copier/Coller les fichiers *settings.ini.sample* 
+- Dans apptax : Copier/Coller les fichiers *config.py.sample* (dossier /apptax)
 - Editer ces fichiers :
 
 **settings.ini.sample**
@@ -324,7 +324,7 @@ Pour générer une clé secrète (32 caractères) : `uuidgen`
 
 ## 3. Modifier les fichiers de configuration en local
 
-- Dans le dossier *config* : Copier/Coller les fichiers *config.py.sample* & *settings.ini.sample*
+- Dans le dossier *config* : Copier/Coller les fichiers *config.py.sample* (dossier /config) & *settings.ini.sample*
 - Editer ces fichiers :
 
 **config.py.sample**
