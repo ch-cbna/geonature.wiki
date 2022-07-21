@@ -50,45 +50,23 @@ Pour connecter directement votre machine à votre compte Github et ainsi éviter
 
 source : http://justinbois.github.io/bootcamp/2021/lessons/l12_version_control_with_git.html
 
-## 2. Crér un Fork du dépôt distant
+## 2. Créer un Fork du dépôt original
 
 1.  Se rendre sur le [dépôt Geonature](https://github.com/PnX-SI/GeoNature)
 2.  Cliquer sur Fork (en haut à droite de la page Github)
     ![8938a314faee42d0598025cf1b25c807.png](file:///home/choarau/.config/joplin-desktop/resources/b8a0fe4d4286451a9fc570167f9f0cfe.png)
 
-## 3. Cloner le dépôt distant en local
+## 3. Cloner le dépôt forké en local
 
 1.  Se placer dans le répertoire du dépôt local
     `cd ~/workspace/geonature/web/`
+
 2.  Récupérer la clé SSH du dépôt distant (copier)
 
 3.  Cloner le dépôt distant dans le dépôt local
-    `git clone git@github.com:PnX-SI/GeoNature.git`
+    `git clone git@github.com:ch-cbna/geonature.git`
 
-## 4. Synchroniser le dépôt local avec le dépôt distant
-
-1.  Synchronisation du dépôt local à partir du parent distant
-    `$ gh repo sync`
-    
-2.  Synchronisation du dépôt local à partir du parent distant sur une branche spécifique
-    `$ gh repo sync --branch v1`
-    
-3.  Synchronisation du Fork avec son parent
-    `$ gh repo sync owner/cli-fork`
-    
-
-Sources :
-
-- https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork#syncing-a-fork-with-the-github-cli
-- https://cli.github.com/manual/gh_repo_sync
-
-**Dans notre cas** :
-`gh repo sync ch-cbna/GeoNature -b develop`
-
-Si les modifications du dépôt amont provoquent un conflit, l'interface CLI de GitHub ne peut pas se synchroniser. Vous pouvez définir l'indicateur `-force` pour écraser la branche de destination.
-Cependant, il est déconseillé de forcer le merge des deux dépôts, s'il y a conflit, utilisez la méthode avec Git :
-
-### 1. Configurer un fork distant
+## 4. Configurer le dépôt upstream (original)
 
 Vous devez indiquer le dépôt *upstream*(amont) dans Git pour synchroniser les modifications que vous faites dans votre Fork avec le dépôt original.
 
@@ -103,7 +81,31 @@ c. Vérifier le nouveau dépôt *upstream* que vous avez spécifié pour votre f
 
 Source : https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/configuring-a-remote-for-a-fork
 
-### 2. Synchroniser notre fork
+### Pour synchroniser le dépôt local avec le dépôt distant avec Github Cli
+
+*  Synchronisation du dépôt local à partir du parent distant
+    `$ gh repo sync`
+    
+*  Synchronisation du dépôt local à partir du parent distant sur une branche spécifique
+    `$ gh repo sync --branch <name>`
+    
+*  Synchronisation du Fork avec son parent
+    `$ gh repo sync <owner>/<upstream_name>`
+
+**Dans notre cas** :
+`gh repo sync ch-cbna/GeoNature -b develop`
+
+Sources :
+
+- https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork#syncing-a-fork-with-the-github-cli
+- https://cli.github.com/manual/gh_repo_sync
+
+
+Si les modifications du dépôt amont provoquent un conflit, l'interface CLI de GitHub ne peut pas se synchroniser. Vous pouvez définir l'indicateur `-force` pour écraser la branche de destination.
+Cependant, il est déconseillé de forcer le merge des deux dépôts, s'il y a conflit, utilisez la méthode avec Git :
+
+
+### Synchronisation du fork en ligne de commande (sans github cli)
 
 a. Changer le répertoire de travail actuel pour votre projet local.
 
@@ -118,7 +120,7 @@ d. Fusionner les changements de la branche *upstream* par défaut dans votre bra
 
 Source : https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork
 
-## 5. Créer une pull request à partir d'un fork
+### Créer une pull request à partir d'un fork
 
 Vous pouvez créer une pull request pour proposer les modifications que vous avez apportées, à un fork d'un dépôt *upstream*. Dans notre cas, les modifications apportées en local seront envoyées pour discussion /révision/acceptation dans le dépôt Geonature.
 
