@@ -269,6 +269,11 @@ Pour générer une clé secrète (32 caractères) : `uuidgen`
     `sudo apt install unzip python3-venv libgdal-dev libffi-dev libpangocairo-1.0-0`
     !!PB!! avec libcharls-dev :
     `sudo apt-get install --reinstall libpq-dev`
+    OU
+    `sudo apt remove libcharls2`
+    `sudo apt install libpq-dev`
+
+
     
 - Se placer dans le dossier Taxhub
     `cd taxhub/`
