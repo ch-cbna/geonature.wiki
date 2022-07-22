@@ -407,7 +407,6 @@ taxhub_release=develop
 - Se déconnecter de la base de données dans DBeaver par exemple.
 - Se rendre dans le dossier /install
     `cd install/`
-    `git switch develop`
     `git submodule init && git submodule update`
 
 **Backend**
