@@ -270,9 +270,6 @@ Pour générer une clé secrète (32 caractères) : `uuidgen`
 
     !!PB!! avec libcharls-dev :
     `sudo apt-get install --reinstall libpq-dev`
-    OU
-    `sudo apt remove libcharls2`
-    `sudo apt install libpq-dev`
 
 
     
