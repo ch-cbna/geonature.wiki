@@ -255,7 +255,7 @@ user_pg_pass=geonatadmin
 **config.py.sample**
 
 ```
-SQLALCHEMY_DATABASE_URI = "postgresql://geonatdamin:geonatdamin@localhost/gn2_default"
+SQLALCHEMY_DATABASE_URI = "postgresql://geonatadmin:geonatadmin@localhost/gn2_default"
 SECRET_KEY = 'super secret key'
 ```
 
@@ -315,7 +315,7 @@ Pour générer une clé secrète (32 caractères) : `uuidgen`
 **config.py.sample**
 
 ```
-SQLALCHEMY_DATABASE_URI = "postgresql://geonatdamin:geonatdamin@localhost/gn2_default"
+SQLALCHEMY_DATABASE_URI = "postgresql://geonatadmin:geonatadmin@localhost/gn2_default"
 SECRET_KEY = 'super secret key'
 ```
 
