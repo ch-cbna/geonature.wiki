@@ -219,7 +219,7 @@ https://wiki-intranet.cbn-alpin.fr/informatique/aides/postgresql#deplacer_le_dos
     `git clone git@github.com:PnX-SI/TaxHub.git taxhub`
     
 
-## 2. Synchroniser son dépôt local avec le dépôt distant
+### Synchroniser son dépôt local avec le dépôt original
 
 - Se placer dans le dossier taxhub
     `cd ~/workspace/geonature/web/taxhub/`
@@ -237,10 +237,10 @@ https://wiki-intranet.cbn-alpin.fr/informatique/aides/postgresql#deplacer_le_dos
     `git merge develop`
     
 
-## 3. Modifier les fichiers de configuration en local
+## 2. Modifier les fichiers de configuration en local
 
 - A la racine : Copier/Coller les fichiers *settings.ini.sample* 
-- Dans apptax : Copier/Coller les fichiers *config.py.sample* (dossier /apptax)
+- Dans apptax : Copier/Coller les fichiers *config.py.sample*
 - Editer ces fichiers :
 
 **settings.ini.sample**
@@ -267,6 +267,7 @@ Pour générer une clé secrète (32 caractères) : `uuidgen`
 
 - Installer les dépendances de Geonature
     `sudo apt install unzip python3-venv libgdal-dev libffi-dev libpangocairo-1.0-0`
+
     !!PB!! avec libcharls-dev :
     `sudo apt-get install --reinstall libpq-dev`
     OU
@@ -288,7 +289,7 @@ Pour générer une clé secrète (32 caractères) : `uuidgen`
     `rm -fR venv`
     
 
-## 6. Lancer TaxHub en mode Développement
+## 5. Lancer TaxHub en mode Développement
 
 `cd ~/workspace/geonature/web/taxhub`
 `source venv/bin/activate`
@@ -309,27 +310,9 @@ Pour générer une clé secrète (32 caractères) : `uuidgen`
     `git clone git@github.com:PnX-SI/UsersHub.git usershub`
     
 
-## 2. Synchroniser son dépôt local avec le dépôt distant
+## 2. Modifier les fichiers de configuration en local
 
-- Se placer dans le dossier usershub
-    `cd ~/workspace/geonature/web/usershub/`
-    
-- Basculer sur la branche *Develop* en local
-    `git switch develop`
-    
-- Récupérer la branche *Develop* du dépôt distant dans le dépôt local
-    `git pull`
-    
-- Se déplacer sur la branche qu'on est en train de développer
-    `git switch feat/meshes`
-    
-- Combiner la branche distante sur la branche locale
-    `git merge develop`
-    
-
-## 3. Modifier les fichiers de configuration en local
-
-- Dans le dossier *config* : Copier/Coller les fichiers *config.py.sample* (dossier /config) & *settings.ini.sample*
+- Dans le dossier *config* : Copier/Coller les fichiers *config.py.sample* & *settings.ini.sample*
 - Editer ces fichiers :
 
 **config.py.sample**
@@ -354,7 +337,7 @@ url_application=127.0.0.1:5001
 
 - Les enregistrer-sous en enlevant le "*.sample*" : *config.py* & *settings.ini*
 
-## 4. Installation de l'application Usersub
+## 3. Installation de l'application Usersub
 
 Lancer le fichier d’installation et de configuration de l’application
 `cd ~/workspace/geonature/web/usershub`
