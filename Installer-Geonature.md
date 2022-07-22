@@ -427,22 +427,19 @@ taxhub_release=develop
 Ouvrir 4 consoles :
 
 - **GeoNature**
-    `cd ~/workspace/geonature/web/geonature`
-    `source venv/bin/activate`
+    `cd ~/workspace/geonature/web/geonature/frontend`
     `flask run --port=4200`
     
 - **TaxHub**
     `cd ~/workspace/geonature/web/taxhub`
-    `source venv/bin/activate`
     `flask run --port=5000`
     
 - **UsersHub**
     `cd ~/workspace/geonature/web/usershub`
-    `source venv/bin/activate`
     `flask run --port=5001`
     
 - **Backend GeoNature**
-    `cd ~/workspace/geonature/web/geonature`
+    `cd ~/workspace/geonature/web/geonature/backend`
     `source venv/bin/activate`
     `geonature dev_back`
     
