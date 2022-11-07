@@ -45,7 +45,7 @@ Pour connecter directement votre machine à votre compte Github et ainsi éviter
 - Coller la clé SSH et renseigner le nom de votre machine en tant que titre (ex: pcp-hoarau)
 
 **Fonctionnement de Github**
-![c655d17aae28d13c9cdfb384db4861ec.png](file:///home/choarau/.config/joplin-desktop/resources/0bf2e2f23b6541829a2c72c73b9381b6.png)
+![](file:///home/choarau/.config/joplin-desktop/resources/0bf2e2f23b6541829a2c72c73b9381b6.png)
 ![](http://justinbois.github.io/bootcamp/2021/_images/jessica_lord_git_diagram.png)
 
 source : http://justinbois.github.io/bootcamp/2021/lessons/l12_version_control_with_git.html
