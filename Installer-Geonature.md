@@ -54,7 +54,7 @@ source : http://justinbois.github.io/bootcamp/2021/lessons/l12_version_control_w
 
 1.  Se rendre sur le [dépôt Geonature](https://github.com/PnX-SI/GeoNature)
 2.  Cliquer sur Fork (en haut à droite de la page Github)
-    ![8938a314faee42d0598025cf1b25c807.png](file:///home/choarau/.config/joplin-desktop/resources/b8a0fe4d4286451a9fc570167f9f0cfe.png)
+    ![](file:///home/choarau/.config/joplin-desktop/resources/b8a0fe4d4286451a9fc570167f9f0cfe.png)
 
 ## 3. Cloner le dépôt forké en local
 
