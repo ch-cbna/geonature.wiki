@@ -262,7 +262,7 @@ SECRET_KEY = 'super secret key'
 
 Pour générer une clé secrète (32 caractères) : `uuidgen`
 
-- Les enregistrer-sous en enlevant le "*.sample*" : *setup.py* & *settings.ini*
+- Les enregistrer-sous en enlevant le "*.sample*" : *config.py* & *settings.ini*
 
 ## 4. Installation de l'application TaxHub
 
