@@ -429,7 +429,7 @@ Ouvrir 4 consoles :
 
 - **GeoNature**
     `cd ~/workspace/geonature/web/geonature/frontend`
-    `flask run --port=4200`
+    `npm run start`
     
 - **TaxHub**
     `cd ~/workspace/geonature/web/taxhub`
@@ -442,7 +442,7 @@ Ouvrir 4 consoles :
 - **Backend GeoNature**
     `cd ~/workspace/geonature/web/geonature/backend`
     `source venv/bin/activate`
-    `geonature dev_back`
+    `geonature dev-back`
     
 
 * * *
