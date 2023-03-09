@@ -416,11 +416,11 @@ taxhub_release=develop
 
 **BDD**
 
-`./02_create_db.sh`
+`./03_create_db.sh`
 
 **Frontend**
 
-`./04_install_frontend.sh --dev`
+`./05_install_frontend.sh --dev`
 
 
 ## 3. Lancer Geonature
