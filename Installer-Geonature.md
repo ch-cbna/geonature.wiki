@@ -283,8 +283,8 @@ Pour générer une clé secrète (32 caractères) : `uuidgen`
     `git submodule init` Pour initialiser les sous-modules (dossier Dependencies)
     `git submodule update`
     `./install_app.sh`
-    Si bug au niveau de l'installation de virtual env :
-    `rm -fR venv`
+    Si bug au niveau de l'installation de virtual env, enlever et recréer :
+    `rm -rf venv` & `python3 -m venv venv`
     
 
 ## 5. Lancer TaxHub en mode Développement
