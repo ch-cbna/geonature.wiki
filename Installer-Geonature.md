@@ -202,6 +202,7 @@ Toutes les opérations d'administration se font, au départ, avec l'utilisateur 
 
 ## 5. Editer le fichier de conf pour déplacer la BDD vers /data
 
+Cette étape est nécessaire uniquement quand on a un disque "dur" supplémentaire monté sur /data par exemple.
 https://wiki-intranet.cbn-alpin.fr/informatique/aides/postgresql#deplacer_le_dossier_des_donnees_data_dir
 
 * * *
